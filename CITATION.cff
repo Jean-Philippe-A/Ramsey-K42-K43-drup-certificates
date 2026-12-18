@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these formal certificates or verification tools, please cite this work as below."
+title: "Unconditional DRUP Certification of K42 -> K43 Ramsey Multiplicity Liftings (E <= 2) over the McKay-Radziszowski Catalog"
+authors:
+  - family-names: "Annet"
+    given-names: "Jean-Philippe"
+    affiliation: "Independent Researcher, Belgium"
+version: "1.0.0"
+date-released: 2026-12-18
+doi: "10.5281/zenodo.25140474"
+url: "https://doi.org/10.5281/zenodo.25140474"
+repository-code: "https://github.com/Jean-Philippe-A/Ramsey-K42-K43-drup-certificates"
+license: "CC-BY-4.0"
+keywords:
+  - "Ramsey numbers"
+  - "R(5,5)"
+  - "Ramsey multiplicity"
+  - "(5,5,42)-graphs"
+  - "DRUP"
+  - "DRAT"
+  - "computer-assisted proof"
