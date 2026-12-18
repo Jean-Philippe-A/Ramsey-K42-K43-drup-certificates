@@ -1,0 +1,8 @@
+theme: jekyll-theme-primer
+title: "Jean-Philippe Annet — Ramsey K42 → K43 DRUP Certificates"
+description: "996 formal DRUP/DRAT proof certificates (131,062 RUP steps) and standalone RUP verifier for R(5,5) and K42 → K43 Ramsey liftings (E ≤ 2) over the 656 McKay-Radziszowski (5,5,42)-graphs (DOI: 10.5281/zenodo.25140474)."
+url: "https://jean-philippe-a.github.io"
+baseurl: "/Ramsey-K42-K43-drup-certificates"
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
