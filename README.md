@@ -1,6 +1,7 @@
 # Unconditional DRUP Certification of K42 → K43 Ramsey Multiplicity Liftings (E ≤ 2)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25140474.svg)](https://doi.org/10.5281/zenodo.25140474)
+[![Zero-Trust DRUP Audit](https://github.com/Jean-Philippe-A/Ramsey-K42-K43-drup-certificates/actions/workflows/verify.yml/badge.svg)](https://github.com/Jean-Philippe-A/Ramsey-K42-K43-drup-certificates/actions/workflows/verify.yml)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 Companion verification repository for the preprint and formal proof archive certifying all 1-vertex liftings `K42 → K43` with `E(G) ≤ 2` monochromatic `K5` subgraphs over the McKay–Radziszowski catalog `M_42` (656 known `(5,5,42)`-graphs, 328 complementation pairs), with **zero degree assumptions** (no use of `R(4,5) = 25`).
