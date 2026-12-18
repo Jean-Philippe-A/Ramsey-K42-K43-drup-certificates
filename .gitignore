@@ -1,10 +1,17 @@
-# Protection des notebooks et archives d'exploration privés
+# Protection stricte des notebooks et sauvegardes de recherche privés
 *.ipynb
 .ipynb_checkpoints/
 sauvegarde_*
 *pulsar*
 *kempe*
 *sol_2M*
+
+# Fichiers temporaires LaTeX / OS
+*.aux
+*.log
+*.out
+.DS_Store
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
