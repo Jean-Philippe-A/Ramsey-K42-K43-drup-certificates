@@ -1,3 +1,10 @@
+# Protection des notebooks et archives d'exploration privés
+*.ipynb
+.ipynb_checkpoints/
+sauvegarde_*
+*pulsar*
+*kempe*
+*sol_2M*
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
